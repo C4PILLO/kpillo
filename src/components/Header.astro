@@ -1,0 +1,26 @@
+---
+import { nav, site } from "../data/site";
+import MobileNav from "./MobileNav";
+
+const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+---
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="/" aria-label="kpillo, inicio">{site.name}</a>
+    <nav class="nav-desktop" aria-label="Principal">
+      {
+        nav.map((item) => (
+          <a
+            href={item.href}
+            aria-current={path === item.href ? "page" : undefined}
+          >
+            {item.label}
+          </a>
+        ))
+      }
+      <a class="btn btn-primary" href="/contacto">{site.ctaPrimary}</a>
+    </nav>
+    <MobileNav client:load currentPath={path} />
+  </div>
+</header>

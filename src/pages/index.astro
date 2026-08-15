@@ -1,0 +1,140 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { site } from "../data/site";
+import {
+  services,
+  processSteps,
+  problemPoints,
+  differentiators,
+  notUs,
+} from "../data/services";
+---
+
+<BaseLayout title={site.homeTitle} description={site.description}>
+  <section class="hero wrap">
+    <p class="eyebrow">{site.tagline}</p>
+    <h1>Creamos sitios web que te hacen visible en Google y en IA.</h1>
+    <p class="lede">
+      kpillo es una agencia de desarrollo web especializada en SEO técnico y
+      optimización para sistemas de IA. Construimos sitios rápidos, técnicamente
+      impecables y pensados para aparecer en Google y en las respuestas de
+      inteligencia artificial.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="/contacto">{site.ctaHero}</a>
+      <a class="btn btn-ghost" href="/#proceso">{site.ctaSecondary}</a>
+    </div>
+  </section>
+
+  <section class="section wrap" id="problema">
+    <div class="section-head">
+      <div>
+        <h2>¿Tu web no te trae clientes?</h2>
+        <p>Una web no es “estar online”. Es una herramienta de captación. Si no te encuentra nadie, no trabaja para ti.</p>
+      </div>
+    </div>
+    <ul class="problem-list">
+      {problemPoints.map((item) => <li>{item}</li>)}
+    </ul>
+    <p class="close-line">En kpillo construimos webs pensadas para ser encontradas y para convertir.</p>
+  </section>
+
+  <section class="section wrap" id="servicios">
+    <div class="section-head">
+      <div>
+        <h2>Qué hacemos en kpillo</h2>
+        <p>No vendemos solo diseño. Vendemos visibilidad, rendimiento y clientes.</p>
+      </div>
+    </div>
+    <div class="grid cards-2">
+      {
+        services.map((service) => (
+          <article class="card">
+            <h3>{service.title}</h3>
+            <p>{service.summary}</p>
+            <a class="card-link" href="/contacto">
+              Hablar de mi proyecto
+            </a>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section wrap" id="proceso">
+    <div class="section-head">
+      <div>
+        <h2>Cómo trabajamos</h2>
+        <p>Proceso claro, atención directa, sin burocracia de agencia grande.</p>
+      </div>
+    </div>
+    <div class="process">
+      {
+        processSteps.map((item) => (
+          <article class="card">
+            <p class="step-num">{item.step}</p>
+            <h3>{item.title}</h3>
+            <p>{item.body}</p>
+          </article>
+        ))
+      }
+    </div>
+    <p class="section-cta">
+      <a class="btn btn-primary" href="/contacto">Quiero trabajar con kpillo</a>
+    </p>
+  </section>
+
+  <section class="section wrap" id="por-que">
+    <div class="section-head">
+      <div>
+        <h2>Por qué kpillo</h2>
+        <p>Somos el partner técnico para negocios y profesionales que quieren clientes desde Google y desde la IA.</p>
+      </div>
+    </div>
+    <ul class="problem-list">
+      {differentiators.map((item) => <li>{item}</li>)}
+    </ul>
+    <div class="not-us">
+      {notUs.map((item) => <p>{item}</p>)}
+    </div>
+  </section>
+
+  <section class="section wrap" id="sobre">
+    <div class="section-head">
+      <div>
+        <h2>Sobre kpillo</h2>
+      </div>
+    </div>
+    <div class="prose">
+      <p>
+        kpillo es una agencia de desarrollo web fundada por {site.founder},
+        desarrollador web especializado en SEO, AEO y GEO. Nacimos para ayudar a
+        negocios y profesionales a tener sitios que no solo se vean bien, sino
+        que aparezcan en Google y en las respuestas de inteligencia artificial, y
+        conviertan visitas en clientes.
+      </p>
+      <p>
+        Trabajamos principalmente con Astro, React, TypeScript y herramientas
+        modernas de desarrollo: sitios que cargan muy rápido, se posicionan mejor
+        y son más fáciles de entender para buscadores y para IA.
+      </p>
+      <p>
+        <a class="btn btn-primary" href="/contacto">Hablemos de tu proyecto</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="cta-band">
+      <div>
+        <h2>¿Listo para una web que te haga visible?</h2>
+        <p>
+          Cuéntanos tu proyecto y te diremos cómo podemos ayudarte a conseguir
+          más clientes desde tu web.
+        </p>
+        <p class="trust">Sin compromiso. Te respondemos en menos de 24h.</p>
+      </div>
+      <a class="btn btn-primary" href="/contacto">{site.ctaPrimary}</a>
+    </div>
+  </section>
+</BaseLayout>

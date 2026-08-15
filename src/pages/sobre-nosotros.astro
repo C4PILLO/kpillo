@@ -1,0 +1,36 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { site } from "../data/site";
+---
+
+<BaseLayout
+  title={`Sobre nosotros · ${site.name}`}
+  description="kpillo es una agencia boutique de desarrollo web fundada por Frank Capillo, especializada en SEO técnico, AEO y GEO."
+>
+  <section class="page-intro wrap">
+    <p class="eyebrow">Sobre nosotros</p>
+    <h1>Sobre kpillo</h1>
+    <div class="prose">
+      <p>
+        kpillo es una agencia de desarrollo web fundada por {site.founder},
+        desarrollador web especializado en SEO, AEO y GEO. Nacimos para ayudar a
+        negocios y profesionales a tener sitios que no solo se vean bien, sino
+        que aparezcan en Google y en las respuestas de inteligencia artificial, y
+        conviertan visitas en clientes.
+      </p>
+      <p>
+        No somos una agencia de marketing generalista ni un freelancer barato.
+        Somos el partner técnico para pymes, profesionales y startups que quieren
+        una web que realmente les traiga clientes desde Google y desde la IA.
+      </p>
+      <p>
+        Trabajamos principalmente con Astro, React, TypeScript y herramientas
+        modernas de desarrollo. Astro nos permite sitios que cargan muy rápido:
+        mejor experiencia, mejor posicionamiento y una base sólida para AEO y GEO.
+      </p>
+      <p>
+        <a class="btn btn-primary" href="/contacto">Hablemos de tu proyecto</a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>

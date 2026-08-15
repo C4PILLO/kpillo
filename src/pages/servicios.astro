@@ -1,0 +1,32 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { services } from "../data/services";
+import { site } from "../data/site";
+---
+
+<BaseLayout
+  title={`Servicios · ${site.name}`}
+  description="Desarrollo web técnico con Astro, SEO técnico, AEO, GEO y optimización para sistemas de IA."
+>
+  <section class="page-intro wrap">
+    <p class="eyebrow">Servicios</p>
+    <h1>Qué hacemos en kpillo</h1>
+    <p class="lede">
+      Sitios rápidos, SEO técnico y visibilidad en buscadores y en IA. Cada
+      servicio está pensado para que tu web te traiga clientes, no solo visitas.
+    </p>
+  </section>
+  <section class="section wrap grid cards-2">
+    {
+      services.map((service) => (
+        <article class="card" id={service.slug}>
+          <h2>{service.title}</h2>
+          <p>{service.summary}</p>
+          <a class="card-link" href="/contacto">
+            Saber más
+          </a>
+        </article>
+      ))
+    }
+  </section>
+</BaseLayout>

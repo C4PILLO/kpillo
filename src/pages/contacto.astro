@@ -1,0 +1,24 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ContactForm from "../components/ContactForm";
+import { site } from "../data/site";
+---
+
+<BaseLayout
+  title={`Contacto · ${site.name}`}
+  description="Cuéntanos tu proyecto. Sin compromiso. Te respondemos en menos de 24h."
+>
+  <section class="page-intro wrap">
+    <p class="eyebrow">Contacto</p>
+    <h1>¿Listo para una web que te haga visible?</h1>
+    <p class="lede">
+      Cuéntanos tu proyecto y te diremos cómo podemos ayudarte a conseguir más
+      clientes desde tu web.
+    </p>
+    <p class="trust">Sin compromiso. Te respondemos en menos de 24h.</p>
+    <p>
+      <a class="btn btn-ghost" href={`mailto:${site.email}`}>Escribir a {site.email}</a>
+    </p>
+    <ContactForm client:load />
+  </section>
+</BaseLayout>

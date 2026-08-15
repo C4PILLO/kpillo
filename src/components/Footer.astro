@@ -1,0 +1,32 @@
+---
+import { nav, site } from "../data/site";
+---
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="logo">{site.name}</p>
+      <p>{site.tagline}</p>
+    </div>
+    <nav aria-label="Pie de página">
+      {
+        nav.map((item) => (
+          <a href={item.href}>
+            {item.label}
+          </a>
+        ))
+      }
+    </nav>
+    <div>
+      <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
+      <p>
+        <a href={site.linkedin}>LinkedIn</a>
+        ·
+        <a href={site.github}>GitHub</a>
+        ·
+        <a href={site.twitter}>X</a>
+      </p>
+    </div>
+  </div>
+  <p class="wrap legal">© 2026 kpillo. Todos los derechos reservados.</p>
+</footer>
