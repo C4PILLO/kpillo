@@ -1,0 +1,29 @@
+# kpillo
+
+> Agencia de desarrollo web boutique especializada en SEO técnico, AEO (Answer Engine Optimization) y GEO (Generative Engine Optimization). Creamos sitios rápidos con Astro, pensados para aparecer en Google y en sistemas de IA (ChatGPT, Perplexity, Gemini) y convertir visitas en clientes.
+
+kpillo no es una agencia de marketing generalista ni un servicio de “hacer webs” genérico. Es el partner técnico de pymes, profesionales y startups que quieren visibilidad y captación desde buscadores y desde la IA.
+
+Fundador: Frank Capillo.
+Sitio: https://kpillo.pages.dev/
+Contacto: hola@kpillo.com
+Tagline: kpillo – Webs que aparecen en Google y en IA.
+
+## Páginas
+
+- [Inicio](https://kpillo.pages.dev/): propuesta de valor, problema, servicios, proceso y por qué kpillo.
+- [Servicios](https://kpillo.pages.dev/servicios/): desarrollo web técnico, SEO técnico + AEO + GEO, optimización para IA, auditoría y estrategia.
+- [Sobre nosotros](https://kpillo.pages.dev/sobre-nosotros/): quién es kpillo y cómo trabaja Frank Capillo.
+- [Contacto](https://kpillo.pages.dev/contacto/): formulario y email para hablar de un proyecto.
+
+## Servicios
+
+- Desarrollo web técnico: sitios con Astro, HTML estático, mínimo JavaScript y Core Web Vitals.
+- SEO técnico + AEO + GEO: schema, arquitectura de contenido, llms.txt y datos estructurados.
+- Optimización para IA: que ChatGPT, Perplexity, Gemini y otros entiendan y puedan recomendar el negocio.
+- Auditoría y estrategia: qué cambiar en una web actual para mejorar visibilidad y conversiones.
+
+## Optional
+
+- [Sitemap](https://kpillo.pages.dev/sitemap-index.xml)
+- [robots.txt](https://kpillo.pages.dev/robots.txt)

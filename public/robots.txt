@@ -1,4 +1,24 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kpillo.com/sitemap-index.xml
+# AI crawlers – permitir para búsqueda y citas
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Common Crawl (training) – puedes permitir o bloquear según prefieras
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://kpillo.pages.dev/sitemap-index.xml
